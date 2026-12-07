@@ -7,32 +7,23 @@ A Tinder-style matching system that connects job seekers in Sierra Leone with se
 
 **WokKonek SL** (from the Krio *wok*, "work", and *konek*, "connect") is a Tinder-style matching system that connects job seekers in Sierra Leone with service providers. Seekers swipe on ranked jobs, gigs and apprenticeships, and a match happens only when both sides agree.
 
-| | |
-|---|---|
-| **Course** | PROG101 â€“ Principles of Programming Logic and Design |
-| **Institution** | Limkokwing University of Creative Technology, Sierra Leone |
-| **Assessment** | Final Group Project (20%) |
-| **Semester** | Semester 01, September 2026 â€“ January 2027 |
-| **Examiner** | Elijah Fullah |
-| **Group name** | [Group Name] |
-| **Class** | [Class code] |
 
 ---
 
-## ðŸ‘¥ Group Members
+##  Group Members
 
 | # | Full name | Student ID | Role in project |
 |---|---|---|---|
-| 1 | Choeramdeh Kemie Lewis | [Student ID] | [Role] |
-| 2 | [Full name] | [Student ID] | [Role] |
-| 3 | [Full name] | [Student ID] | [Role] |
-| 4 | [Full name] | [Student ID] | [Role] |
-| 5 | [Full name] | [Student ID] | [Role] |
-| 6 | [Full name] | [Student ID] | [Role] |
+| 1 | Emmanuel Alvin Macarthy | [905006553] |  |
+| 2 | [Umarr Alusine Samura] | [905006521] |  |
+| 3 | [Isaac Samuel Macauley] | [905006573] |  |
+| 4 | [Khadijah Koroma] | [905006546] |  |
+| 5 | [Jeneba Sow] | [905006391] |  |
+| 6 | [Salamatu Pratt] | [905006567] | |
 
 ---
 
-## ðŸ“ Repository Contents
+## Repository Contents
 
 This repository holds every deliverable required by the project brief. The **report** folder contains the formal submission. The **flowcharts** and **pseudocode** folders contain the logic design: one system flowchart in draw.io and a complete runnable program in Flowgorithm, plus pseudocode for every function. The **presentation** folder has the slides for the 5-minute presentation, and **docs** holds the testing evidence and the group's meeting minutes. This README also reproduces the full report below, so the whole project can be read directly on GitHub.
 
